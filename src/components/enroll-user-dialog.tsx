@@ -1,7 +1,6 @@
 "use client";
 
-import { useState, useTransition } from "react";
-import { useFormState } from "react-dom";
+import { useState, useTransition, useActionState, useEffect } from "react";
 import { enrollUserAction } from "@/app/actions";
 import type { EnrolledUser } from "@/lib/types";
 
@@ -19,7 +18,6 @@ import { Label } from "@/components/ui/label";
 import { CameraCapture } from "@/components/camera-capture";
 import { useToast } from "@/hooks/use-toast";
 import { Loader2 } from "lucide-react";
-import { useEffect } from "react";
 
 interface EnrollUserDialogProps {
   open: boolean;
@@ -38,7 +36,7 @@ export function EnrollUserDialog({
   onOpenChange,
   onUserEnrolled,
 }: EnrollUserDialogProps) {
-  const [formState, formAction] = useFormState(enrollUserAction, initialState);
+  const [formState, formAction] = useActionState(enrollUserAction, initialState);
   const [photo, setPhoto] = useState<string | null>(null);
   const [name, setName] = useState("");
   const [isPending, startTransition] = useTransition();
