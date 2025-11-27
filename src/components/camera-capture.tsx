@@ -4,6 +4,7 @@ import { useRef, useEffect, useState } from "react";
 import { Button } from "@/components/ui/button";
 import { useToast } from "@/hooks/use-toast";
 import { Camera, RotateCcw, VideoOff, Loader2 } from "lucide-react";
+import { cn } from "@/lib/utils";
 
 interface CameraCaptureProps {
   onCapture: (imageDataUri: string) => void;

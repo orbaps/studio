@@ -25,7 +25,7 @@ import { DoorLock } from "@/components/door-lock";
 import { EnrollUserDialog } from "@/components/enroll-user-dialog";
 import { AccessLogs } from "@/components/access-logs";
 import { CameraCapture } from "@/components/camera-capture";
-import { Home, Users, History, Loader2, ScanFace } from "lucide-react";
+import { Home, Users, History, Loader2, ScanFace, UserPlus } from "lucide-react";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "./ui/table";
 import { ScrollArea } from "./ui/scroll-area";
 import Image from "next/image";
